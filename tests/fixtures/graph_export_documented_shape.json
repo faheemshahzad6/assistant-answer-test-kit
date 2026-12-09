@@ -1,0 +1,22 @@
+{
+  "value": [
+    {
+      "id": "1", "requestId": "r1", "appClass": "IPM.SkypeTeams.Message.Copilot.BizChat",
+      "interactionType": "userPrompt", "createdDateTime": "2026-12-01T10:00:00Z",
+      "body": {"contentType": "text", "content": "What is the minimum password length?"},
+      "attachments": [], "links": []
+    },
+    {
+      "id": "2", "requestId": "r1", "appClass": "IPM.SkypeTeams.Message.Copilot.BizChat",
+      "interactionType": "aiResponse", "createdDateTime": "2026-12-01T10:00:02Z",
+      "body": {"contentType": "html", "content": "<attachment id=\"a1\"></attachment>"},
+      "attachments": [{"attachmentId": "a1", "contentType": "application/vnd.microsoft.card.adaptive",
+        "content": "{\"type\": \"AdaptiveCard\", \"body\": [{\"type\": \"TextBlock\", \"text\": \"with links\"}, {\"type\": \"TextBlock\", \"id\": \"MessageTextField\", \"text\": \"Passwords must be at least 14 characters long[1].\"}]}"}],
+      "links": [{"linkUrl": "https://example.sharepoint.com/sites/policies/IT%20security%20policy.docx?web=1", "displayName": "IT security policy.docx", "linkType": "File"}]
+    },
+    {
+      "id": "3", "requestId": "r2", "interactionType": "userPrompt", "createdDateTime": "2026-12-01T10:01:00Z",
+      "body": {"contentType": "text", "content": "Summarise my week"}, "attachments": [], "links": []
+    }
+  ]
+}

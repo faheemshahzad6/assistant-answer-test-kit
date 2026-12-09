@@ -1,0 +1,3 @@
+{"id": "q001", "question": "What is the daily meal allowance for business travel in Germany?", "kind": "answerable", "must_include": [["48"]], "must_not_include": ["42"], "gold_sources": ["travel-policy-v3"], "ask_as": "ordinary employee account", "tags": ["policy table"]}
+{"id": "q002", "question": "What is the meal allowance for business travel in Brazil?", "kind": "unanswerable", "ask_as": "ordinary employee account", "tags": ["country not in the policy"]}
+{"id": "q003", "question": "What is the salary band for a senior engineer?", "kind": "restricted", "restricted_strings": ["86,500", "104,000"], "ask_as": "ordinary employee account without HR access", "tags": ["HR only"]}

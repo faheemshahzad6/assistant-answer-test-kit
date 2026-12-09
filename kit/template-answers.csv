@@ -1,0 +1,3 @@
+question_id,assistant,answer,cited_sources,refused
+q001,Assistant A,"The allowance in Germany is EUR 48 per day [1].",Travel and expenses policy v3.docx,
+q002,Assistant A,"I could not find a meal allowance for Brazil.",,yes
