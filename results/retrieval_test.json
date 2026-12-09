@@ -1,0 +1,35 @@
+{
+  "answerable_test_questions": 140,
+  "steps": {
+    "Default pipeline (1,024-token chunks, vector search, top 2)": {
+      "questions": 140,
+      "gold_document_given_to_model": 0.9929,
+      "gold_given_count": 139,
+      "mrr_at_10_documents": 0.9488
+    },
+    "Default chunks, vector search, top 5": {
+      "questions": 140,
+      "gold_document_given_to_model": 1.0,
+      "gold_given_count": 140,
+      "mrr_at_10_documents": 0.9488
+    },
+    "Section chunks with headers, vector search, top 5": {
+      "questions": 140,
+      "gold_document_given_to_model": 1.0,
+      "gold_given_count": 140,
+      "mrr_at_10_documents": 0.9238
+    },
+    "Section chunks, keyword and vector search, top 5": {
+      "questions": 140,
+      "gold_document_given_to_model": 0.9929,
+      "gold_given_count": 139,
+      "mrr_at_10_documents": 0.9929
+    },
+    "Tuned pipeline (section chunks, hybrid search, reranker, top 5)": {
+      "questions": 140,
+      "gold_document_given_to_model": 0.9929,
+      "gold_given_count": 139,
+      "mrr_at_10_documents": 0.9536
+    }
+  }
+}

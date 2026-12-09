@@ -1,0 +1,48 @@
+{
+  "refusal_threshold": 7.546043,
+  "answerable_test_questions": 140,
+  "answerable_below_threshold": 23,
+  "declined_answerable": 24,
+  "declined_by_threshold": 23,
+  "declined_by_model": 1,
+  "by_kind_of_question": {
+    "table": {
+      "by_threshold": 22,
+      "by_model": 0
+    },
+    "policy": {
+      "by_threshold": 1,
+      "by_model": 0
+    },
+    "meeting decision": {
+      "by_threshold": 0,
+      "by_model": 1
+    }
+  },
+  "top_scores_of_declined": [
+    -11.134,
+    1.673,
+    1.98,
+    2.806,
+    2.923,
+    2.967,
+    3.398,
+    3.497,
+    3.546,
+    3.807,
+    3.922,
+    3.967,
+    4.193,
+    4.293,
+    4.345,
+    4.356,
+    4.574,
+    4.604,
+    4.701,
+    4.808,
+    5.035,
+    5.657,
+    5.968,
+    10.064
+  ]
+}

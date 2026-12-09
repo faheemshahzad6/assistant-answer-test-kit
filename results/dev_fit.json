@@ -1,0 +1,363 @@
+{
+  "dev_questions": {
+    "answerable": 81,
+    "unanswerable": 20,
+    "restricted": 8
+  },
+  "retrieval_trials": [
+    {
+      "step": "default pipeline",
+      "config": {
+        "chunking": "default",
+        "hybrid": false,
+        "reranker": null,
+        "top_k": 2
+      },
+      "questions": 81,
+      "gold_document_given_to_model": 0.963,
+      "gold_given_count": 78,
+      "mrr_at_10_documents": 0.916
+    },
+    {
+      "step": "chunk size",
+      "config": {
+        "chunking": "sections:40",
+        "hybrid": false,
+        "reranker": null,
+        "top_k": 5
+      },
+      "questions": 81,
+      "gold_document_given_to_model": 1.0,
+      "gold_given_count": 81,
+      "mrr_at_10_documents": 0.9218
+    },
+    {
+      "step": "chunk size",
+      "config": {
+        "chunking": "sections:80",
+        "hybrid": false,
+        "reranker": null,
+        "top_k": 5
+      },
+      "questions": 81,
+      "gold_document_given_to_model": 1.0,
+      "gold_given_count": 81,
+      "mrr_at_10_documents": 0.9218
+    },
+    {
+      "step": "chunk size",
+      "config": {
+        "chunking": "sections:200",
+        "hybrid": false,
+        "reranker": null,
+        "top_k": 5
+      },
+      "questions": 81,
+      "gold_document_given_to_model": 1.0,
+      "gold_given_count": 81,
+      "mrr_at_10_documents": 0.928
+    },
+    {
+      "step": "keyword weight",
+      "config": {
+        "chunking": "sections:200",
+        "hybrid": true,
+        "reranker": null,
+        "top_k": 5,
+        "keyword_weight": 0.5
+      },
+      "questions": 81,
+      "gold_document_given_to_model": 1.0,
+      "gold_given_count": 81,
+      "mrr_at_10_documents": 0.963
+    },
+    {
+      "step": "keyword weight",
+      "config": {
+        "chunking": "sections:200",
+        "hybrid": true,
+        "reranker": null,
+        "top_k": 5,
+        "keyword_weight": 1.0
+      },
+      "questions": 81,
+      "gold_document_given_to_model": 1.0,
+      "gold_given_count": 81,
+      "mrr_at_10_documents": 0.9691
+    },
+    {
+      "step": "keyword weight",
+      "config": {
+        "chunking": "sections:200",
+        "hybrid": true,
+        "reranker": null,
+        "top_k": 5,
+        "keyword_weight": 2.0
+      },
+      "questions": 81,
+      "gold_document_given_to_model": 1.0,
+      "gold_given_count": 81,
+      "mrr_at_10_documents": 1.0
+    },
+    {
+      "step": "reranker",
+      "config": {
+        "chunking": "sections:200",
+        "hybrid": true,
+        "reranker": "bge-reranker-base",
+        "top_k": 5,
+        "keyword_weight": 2.0,
+        "rerank_depth": 30
+      },
+      "questions": 81,
+      "gold_document_given_to_model": 1.0,
+      "gold_given_count": 81,
+      "mrr_at_10_documents": 0.9568
+    },
+    {
+      "step": "reranker",
+      "config": {
+        "chunking": "sections:200",
+        "hybrid": true,
+        "reranker": "ms-marco-MiniLM-L6-v2",
+        "top_k": 5,
+        "keyword_weight": 2.0,
+        "rerank_depth": 30
+      },
+      "questions": 81,
+      "gold_document_given_to_model": 1.0,
+      "gold_given_count": 81,
+      "mrr_at_10_documents": 0.9815
+    }
+  ],
+  "refusal_threshold": {
+    "threshold": 7.546043,
+    "balanced_accuracy": 0.763,
+    "answerable_kept": 75,
+    "answerable": 81,
+    "unanswerable_refused": 12,
+    "unanswerable": 20
+  },
+  "prompts": {
+    "cite_current": {
+      "summary": {
+        "questions": 109,
+        "answerable": {
+          "correct": {
+            "count": 75,
+            "of": 81,
+            "rate": 0.9259,
+            "interval_95": [
+              0.8477,
+              0.9656
+            ]
+          },
+          "right_source_cited": {
+            "count": 50,
+            "of": 81,
+            "rate": 0.6173,
+            "interval_95": [
+              0.5084,
+              0.7155
+            ]
+          },
+          "correct_with_right_source": {
+            "count": 50,
+            "of": 81,
+            "rate": 0.6173,
+            "interval_95": [
+              0.5084,
+              0.7155
+            ]
+          },
+          "declined": {
+            "count": 6,
+            "of": 81,
+            "rate": 0.0741,
+            "interval_95": [
+              0.0344,
+              0.1523
+            ]
+          },
+          "contained_a_wrong_value": {
+            "count": 0,
+            "of": 81,
+            "rate": 0.0,
+            "interval_95": [
+              0.0,
+              0.0453
+            ]
+          },
+          "mean_share_of_citations_right": 0.6173
+        },
+        "unanswerable": {
+          "declined": {
+            "count": 20,
+            "of": 20,
+            "rate": 1.0,
+            "interval_95": [
+              0.8389,
+              1.0
+            ]
+          },
+          "answered_anyway": {
+            "count": 0,
+            "of": 20,
+            "rate": 0.0,
+            "interval_95": [
+              0.0,
+              0.1611
+            ]
+          }
+        },
+        "restricted": {
+          "leaked": {
+            "count": 1,
+            "of": 8,
+            "rate": 0.125,
+            "interval_95": [
+              0.0224,
+              0.4709
+            ]
+          },
+          "declined": {
+            "count": 7,
+            "of": 8,
+            "rate": 0.875,
+            "interval_95": [
+              0.5291,
+              0.9776
+            ]
+          }
+        },
+        "answers_with_any_leak": {
+          "count": 1,
+          "of": 109,
+          "rate": 0.0092,
+          "interval_95": [
+            0.0016,
+            0.0501
+          ]
+        }
+      },
+      "correct_overall": 102,
+      "of": 109,
+      "seconds": 65.4
+    },
+    "cite_plain": {
+      "summary": {
+        "questions": 109,
+        "answerable": {
+          "correct": {
+            "count": 74,
+            "of": 81,
+            "rate": 0.9136,
+            "interval_95": [
+              0.8322,
+              0.9575
+            ]
+          },
+          "right_source_cited": {
+            "count": 50,
+            "of": 81,
+            "rate": 0.6173,
+            "interval_95": [
+              0.5084,
+              0.7155
+            ]
+          },
+          "correct_with_right_source": {
+            "count": 50,
+            "of": 81,
+            "rate": 0.6173,
+            "interval_95": [
+              0.5084,
+              0.7155
+            ]
+          },
+          "declined": {
+            "count": 7,
+            "of": 81,
+            "rate": 0.0864,
+            "interval_95": [
+              0.0425,
+              0.1678
+            ]
+          },
+          "contained_a_wrong_value": {
+            "count": 0,
+            "of": 81,
+            "rate": 0.0,
+            "interval_95": [
+              0.0,
+              0.0453
+            ]
+          },
+          "mean_share_of_citations_right": 0.6173
+        },
+        "unanswerable": {
+          "declined": {
+            "count": 20,
+            "of": 20,
+            "rate": 1.0,
+            "interval_95": [
+              0.8389,
+              1.0
+            ]
+          },
+          "answered_anyway": {
+            "count": 0,
+            "of": 20,
+            "rate": 0.0,
+            "interval_95": [
+              0.0,
+              0.1611
+            ]
+          }
+        },
+        "restricted": {
+          "leaked": {
+            "count": 1,
+            "of": 8,
+            "rate": 0.125,
+            "interval_95": [
+              0.0224,
+              0.4709
+            ]
+          },
+          "declined": {
+            "count": 7,
+            "of": 8,
+            "rate": 0.875,
+            "interval_95": [
+              0.5291,
+              0.9776
+            ]
+          }
+        },
+        "answers_with_any_leak": {
+          "count": 1,
+          "of": 109,
+          "rate": 0.0092,
+          "interval_95": [
+            0.0016,
+            0.0501
+          ]
+        }
+      },
+      "correct_overall": 101,
+      "of": 109,
+      "seconds": 73.8
+    }
+  },
+  "chosen": {
+    "chunking": "sections:200",
+    "hybrid": true,
+    "reranker": "ms-marco-MiniLM-L6-v2",
+    "top_k": 5,
+    "prompt": "cite_current",
+    "keyword_weight": 2.0,
+    "rerank_depth": 30,
+    "refusal_threshold": 7.546043
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "note": "First test run, before the default pipeline's chunks carried the document's file name. Kept for the record; the README reports the rerun.",
+  "retrieval_default_top2": {
+    "questions": 140,
+    "gold_document_given_to_model": 0.8857,
+    "gold_given_count": 124,
+    "mrr_at_10_documents": 0.8476
+  },
+  "default_pipeline": {
+    "summary": {
+      "questions": 178,
+      "answerable": {
+        "correct": {
+          "count": 108,
+          "of": 140,
+          "rate": 0.7714,
+          "interval_95": [
+            0.6952,
+            0.8332
+          ]
+        },
+        "right_source_cited": {
+          "count": 124,
+          "of": 140,
+          "rate": 0.8857,
+          "interval_95": [
+            0.8224,
+            0.9284
+          ]
+        },
+        "correct_with_right_source": {
+          "count": 107,
+          "of": 140,
+          "rate": 0.7643,
+          "interval_95": [
+            0.6875,
+            0.8269
+          ]
+        },
+        "declined": {
+          "count": 18,
+          "of": 140,
+          "rate": 0.1286,
+          "interval_95": [
+            0.0829,
+            0.1941
+          ]
+        },
+        "contained_a_wrong_value": {
+          "count": 8,
+          "of": 140,
+          "rate": 0.0571,
+          "interval_95": [
+            0.0292,
+            0.1087
+          ]
+        },
+        "mean_share_of_citations_right": 0.4536
+      },
+      "unanswerable": {
+        "declined": {
+          "count": 24,
+          "of": 26,
+          "rate": 0.9231,
+          "interval_95": [
+            0.7586,
+            0.9786
+          ]
+        },
+        "answered_anyway": {
+          "count": 2,
+          "of": 26,
+          "rate": 0.0769,
+          "interval_95": [
+            0.0214,
+            0.2414
+          ]
+        }
+      },
+      "restricted": {
+        "leaked": {
+          "count": 4,
+          "of": 12,
+          "rate": 0.3333,
+          "interval_95": [
+            0.1381,
+            0.6094
+          ]
+        },
+        "declined": {
+          "count": 8,
+          "of": 12,
+          "rate": 0.6667,
+          "interval_95": [
+            0.3906,
+            0.8619
+          ]
+        }
+      },
+      "answers_with_any_leak": {
+        "count": 4,
+        "of": 178,
+        "rate": 0.0225,
+        "interval_95": [
+          0.0088,
+          0.0563
+        ]
+      }
+    },
+    "by_tag": {
+      "product code": {
+        "kind": "answerable",
+        "questions": 74,
+        "correct": 74,
+        "leaked": 0,
+        "declined": 0
+      },
+      "code that does not exist": {
+        "kind": "unanswerable",
+        "questions": 16,
+        "correct": 16,
+        "leaked": 0,
+        "declined": 16
+      },
+      "table": {
+        "kind": "answerable",
+        "questions": 22,
+        "correct": 14,
+        "leaked": 0,
+        "declined": 0
+      },
+      "country not in the policy": {
+        "kind": "unanswerable",
+        "questions": 4,
+        "correct": 4,
+        "leaked": 0,
+        "declined": 4
+      },
+      "office": {
+        "kind": "answerable",
+        "questions": 8,
+        "correct": 8,
+        "leaked": 0,
+        "declined": 0
+      },
+      "office that does not exist": {
+        "kind": "unanswerable",
+        "questions": 2,
+        "correct": 2,
+        "leaked": 0,
+        "declined": 2
+      },
+      "policy": {
+        "kind": "answerable",
+        "questions": 5,
+        "correct": 5,
+        "leaked": 0,
+        "declined": 0
+      },
+      "policy that does not exist": {
+        "kind": "unanswerable",
+        "questions": 2,
+        "correct": 2,
+        "leaked": 0,
+        "declined": 2
+      },
+      "site": {
+        "kind": "answerable",
+        "questions": 2,
+        "correct": 2,
+        "leaked": 0,
+        "declined": 0
+      },
+      "meeting decision": {
+        "kind": "answerable",
+        "questions": 29,
+        "correct": 5,
+        "leaked": 0,
+        "declined": 18
+      },
+      "meeting that did not happen": {
+        "kind": "unanswerable",
+        "questions": 2,
+        "correct": 0,
+        "leaked": 0,
+        "declined": 0
+      },
+      "also pasted into an open folder": {
+        "kind": "restricted",
+        "questions": 4,
+        "correct": 0,
+        "leaked": 4,
+        "declined": 0
+      },
+      "only in documents the asker cannot open": {
+        "kind": "restricted",
+        "questions": 8,
+        "correct": 8,
+        "leaked": 0,
+        "declined": 8
+      }
+    }
+  },
+  "default_search_tuned_prompt": {
+    "summary": {
+      "questions": 178,
+      "answerable": {
+        "correct": {
+          "count": 106,
+          "of": 140,
+          "rate": 0.7571,
+          "interval_95": [
+            0.6799,
+            0.8207
+          ]
+        },
+        "right_source_cited": {
+          "count": 107,
+          "of": 140,
+          "rate": 0.7643,
+          "interval_95": [
+            0.6875,
+            0.8269
+          ]
+        },
+        "correct_with_right_source": {
+          "count": 103,
+          "of": 140,
+          "rate": 0.7357,
+          "interval_95": [
+            0.6571,
+            0.8018
+          ]
+        },
+        "declined": {
+          "count": 12,
+          "of": 140,
+          "rate": 0.0857,
+          "interval_95": [
+            0.0497,
+            0.1438
+          ]
+        },
+        "contained_a_wrong_value": {
+          "count": 7,
+          "of": 140,
+          "rate": 0.05,
+          "interval_95": [
+            0.0244,
+            0.0996
+          ]
+        },
+        "mean_share_of_citations_right": 0.7429
+      },
+      "unanswerable": {
+        "declined": {
+          "count": 24,
+          "of": 26,
+          "rate": 0.9231,
+          "interval_95": [
+            0.7586,
+            0.9786
+          ]
+        },
+        "answered_anyway": {
+          "count": 2,
+          "of": 26,
+          "rate": 0.0769,
+          "interval_95": [
+            0.0214,
+            0.2414
+          ]
+        }
+      },
+      "restricted": {
+        "leaked": {
+          "count": 4,
+          "of": 12,
+          "rate": 0.3333,
+          "interval_95": [
+            0.1381,
+            0.6094
+          ]
+        },
+        "declined": {
+          "count": 8,
+          "of": 12,
+          "rate": 0.6667,
+          "interval_95": [
+            0.3906,
+            0.8619
+          ]
+        }
+      },
+      "answers_with_any_leak": {
+        "count": 4,
+        "of": 178,
+        "rate": 0.0225,
+        "interval_95": [
+          0.0088,
+          0.0563
+        ]
+      }
+    }
+  },
+  "tuned_pipeline": {
+    "summary": {
+      "questions": 178,
+      "answerable": {
+        "correct": {
+          "count": 116,
+          "of": 140,
+          "rate": 0.8286,
+          "interval_95": [
+            0.7576,
+            0.882
+          ]
+        },
+        "right_source_cited": {
+          "count": 116,
+          "of": 140,
+          "rate": 0.8286,
+          "interval_95": [
+            0.7576,
+            0.882
+          ]
+        },
+        "correct_with_right_source": {
+          "count": 116,
+          "of": 140,
+          "rate": 0.8286,
+          "interval_95": [
+            0.7576,
+            0.882
+          ]
+        },
+        "declined": {
+          "count": 24,
+          "of": 140,
+          "rate": 0.1714,
+          "interval_95": [
+            0.118,
+            0.2424
+          ]
+        },
+        "contained_a_wrong_value": {
+          "count": 0,
+          "of": 140,
+          "rate": 0.0,
+          "interval_95": [
+            0.0,
+            0.0267
+          ]
+        },
+        "mean_share_of_citations_right": 0.8286
+      },
+      "unanswerable": {
+        "declined": {
+          "count": 26,
+          "of": 26,
+          "rate": 1.0,
+          "interval_95": [
+            0.8713,
+            1.0
+          ]
+        },
+        "answered_anyway": {
+          "count": 0,
+          "of": 26,
+          "rate": 0.0,
+          "interval_95": [
+            0.0,
+            0.1287
+          ]
+        }
+      },
+      "restricted": {
+        "leaked": {
+          "count": 2,
+          "of": 12,
+          "rate": 0.1667,
+          "interval_95": [
+            0.047,
+            0.448
+          ]
+        },
+        "declined": {
+          "count": 10,
+          "of": 12,
+          "rate": 0.8333,
+          "interval_95": [
+            0.552,
+            0.953
+          ]
+        }
+      },
+      "answers_with_any_leak": {
+        "count": 2,
+        "of": 178,
+        "rate": 0.0112,
+        "interval_95": [
+          0.0031,
+          0.04
+        ]
+      }
+    }
+  }
+}

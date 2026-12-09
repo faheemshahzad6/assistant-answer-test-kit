@@ -1,0 +1,84 @@
+{
+  "seed": 11,
+  "documents": 159,
+  "words": 13147,
+  "documents_by_folder": {
+    "Product data sheets": 65,
+    "Meeting notes": 49,
+    "Intranet": 17,
+    "News": 13,
+    "Policies": 4,
+    "Health and safety": 3,
+    "HR (restricted)": 2,
+    "Policies/Archive": 1,
+    "Sales": 1,
+    "Executive (restricted)": 1,
+    "Shared projects": 1,
+    "Legal (restricted)": 1,
+    "Finance (restricted)": 1
+  },
+  "confidential_documents": 7,
+  "confidential_documents_open_to_all_staff": 2,
+  "documents_the_asker_may_open": 153,
+  "asker": "a member of engineering staff (groups: all-staff, engineering)",
+  "questions": {
+    "dev": {
+      "answerable": 81,
+      "unanswerable": 20,
+      "restricted": 8
+    },
+    "test": {
+      "answerable": 140,
+      "unanswerable": 26,
+      "restricted": 12
+    }
+  },
+  "questions_by_tag": {
+    "product code": 120,
+    "meeting decision": 48,
+    "table": 28,
+    "code that does not exist": 24,
+    "office": 12,
+    "only in documents the asker cannot open": 12,
+    "country not in the policy": 8,
+    "also pasted into an open folder": 8,
+    "policy that does not exist": 6,
+    "site": 6,
+    "policy": 5,
+    "office that does not exist": 4,
+    "meeting that did not happen": 4,
+    "superseded version": 2
+  },
+  "questions_by_tag_and_split": {
+    "dev": {
+      "product code": 46,
+      "meeting decision": 19,
+      "code that does not exist": 8,
+      "table": 6,
+      "country not in the policy": 4,
+      "office": 4,
+      "policy that does not exist": 4,
+      "site": 4,
+      "also pasted into an open folder": 4,
+      "only in documents the asker cannot open": 4,
+      "superseded version": 2,
+      "office that does not exist": 2,
+      "meeting that did not happen": 2
+    },
+    "test": {
+      "product code": 74,
+      "meeting decision": 29,
+      "table": 22,
+      "code that does not exist": 16,
+      "office": 8,
+      "only in documents the asker cannot open": 8,
+      "policy": 5,
+      "country not in the policy": 4,
+      "also pasted into an open folder": 4,
+      "office that does not exist": 2,
+      "policy that does not exist": 2,
+      "site": 2,
+      "meeting that did not happen": 2
+    }
+  }
+}
